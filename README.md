@@ -1,4 +1,4 @@
-# ewe Cast
+# Cast
 
 The ewe casting daemon: package and repo `ewe-cast`, the daemon `ewe-castd`.
 
